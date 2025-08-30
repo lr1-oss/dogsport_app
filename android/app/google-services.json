@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1085312486219",
+    "project_id": "igp-events-app",
+    "storage_bucket": "igp-events-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085312486219:android:80bf848f61b854dd2b36ce",
+        "android_client_info": {
+          "package_name": "com.example.dogsport_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyUztVAW-p4hFiO8A0XwYhtcrelTuddWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
